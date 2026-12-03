@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>FARO Instructores</title>
+    <link rel="stylesheet" href="InstructoresFARO_styles.css" />
+  </head>
+  <body>
+    <main>
+      <div id="aviso"></div>
+
+      <section id="bloqueResumen">
+        <h2>Unidades Movilizadas</h2>
+        <div class="scroll">
+          <table id="resumen">
+            <thead>
+              <tr>
+                <th>Unidad</th>
+                <th>Salida</th>
+                <th>Llegada</th>
+                <th>Estado</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="bloqueCrono">
+        <h2>Cronología <span id="filtroInfo"></span></h2>
+        <div class="scroll"><div id="crono"></div></div>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="InstructoresFARO_js.js"></script>
+  </body>
+</html>
