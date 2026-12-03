@@ -1,7 +1,3 @@
-# QUE HACER EN EL SERVIDOR PARA QUE SUBA Y BAJE EL JSON
-
-ssh root@IP_SERVER
-
 # Crear carpeta
 mkdir -p /var/www/ais_data
 cd /var/www/ais_data
